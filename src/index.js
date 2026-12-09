@@ -16,3 +16,17 @@ function setTheme(){
 }
 
 document.getElementById("switch-theme-button").addEventListener("click", setTheme);
+
+
+
+const expandButtons = document.querySelectorAll(".expand-btn");
+
+expandButtons.forEach(button => {
+    button.addEventListener("click", () => {
+        const entryWrapper = button.closest(".entry-wrapper");
+        const isExpanded = entryWrapper.classList.toggle("expanded");
+
+        button.querySelector("span").textContent =
+            isExpanded ? "arrow_drop_down" : "arrow_left";
+    });
+});
