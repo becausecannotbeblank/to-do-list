@@ -134,6 +134,7 @@ button:hover{
     flex-direction: row;
     flex: 1;
     padding: 1rem;
+    gap: 1rem;
 }
 
 .list-container{
